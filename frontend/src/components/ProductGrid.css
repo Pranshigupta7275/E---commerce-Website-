@@ -1,0 +1,23 @@
+/* Styles for the main grid container */
+.product-grid {
+  display: grid;
+  /* Creates a responsive grid that automatically fits columns */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Styles for the error message display */
+.error-message {
+  padding: 1rem 1.5rem;
+  margin: 2rem auto;
+  max-width: 600px;
+  text-align: center;
+  color: #721c24; /* Dark red text */
+  background-color: #f8d7da; /* Light red background */
+  border: 1px solid #f5c6cb; /* Red border */
+  border-radius: 8px;
+  font-weight: 500;
+}
